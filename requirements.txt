@@ -1,0 +1,7 @@
+# Core dependencies
+python-telegram-bot>=20.7
+yt-dlp>=2024.7.0
+
+# Optional: For PO Token generation via browser (run locally)
+# selenium-wire>=5.1.1
+# selenium>=4.15.0
